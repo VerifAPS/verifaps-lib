@@ -41,7 +41,7 @@ dependencies {
     implementation(project(":geteta"))
 
     implementation("org.sosy-lab:java-smt:5.0.1-523-g9001c0ea4")
-    val z3Version = "4.16.0"
+    val z3Version = "5.4.1"
     //javasmt-solver-z3-4.13.4-libz3-x64.dll
     runtimeOnly("org.sosy-lab:javasmt-solver-z3:$z3Version:libz3-x64@dll")
     runtimeOnly("org.sosy-lab:javasmt-solver-z3:$z3Version:libz3java-x64@dll")
