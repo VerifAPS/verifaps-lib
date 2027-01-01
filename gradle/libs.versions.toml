@@ -3,8 +3,8 @@
 # https://docs.gradle.org/current/userguide/platforms.html#sub::toml-dependencies-format
 
 [versions]
-kotlin = "2.4.21"
-kotlinxDatetime = "0.8.0-0.6.x-compat"
+kotlin = "2.5.0"
+kotlinxDatetime = "0.9.1-0.6.x-compat"
 kotlinxSerializationJSON = "1.13.0"
 kotlinxCoroutines = "1.11.0"
 junit = "6.1.3"
