@@ -82,7 +82,7 @@ val tmpTools = project.layout.buildDirectory.dir("tmp/tools").get().asFile.toPat
 
 //region Download Linux Tools
 val downloadNuxmvLinux by tasks.registering(Download::class) {
-    source.set(uri("https://nuxmv.fbk.eu/theme/download.php?file=nuXmv-2.1.0-linux64.tar.xz"))
+    source.set(uri("https://nuxmv.fbk.eu/downloads/nuXmv-2.1.0-linux64.tar.xz"))
     outputFile.set(tmpTools.resolve("nuxmv-linux-64.tar.xz").toFile())
 }
 
@@ -106,7 +106,7 @@ val downloadZ3Win by tasks.registering(Download::class) {
 }
 
 val downloadNuxmvWin by tasks.registering(Download::class) {
-    source.set(uri("https://nuxmv.fbk.eu/theme/download.php?file=nuXmv-2.1.0-win64.7z"))
+    source.set(uri("https://nuxmv.fbk.eu/downloads/nuXmv-2.1.0-win64.7z"))
     outputFile.set(tmpTools.resolve("nuxmv-windows.7z").toFile())
 }
 
@@ -125,7 +125,7 @@ val downloadZ3Macos by tasks.registering(Download::class) {
 }
 
 val downloadNuxmvMac by tasks.registering(Download::class) {
-    source.set(uri("https://nuxmv.fbk.eu/theme/download.php?file=nuXmv-2.1.0-macos-universal.tar.xz"))
+    source.set(uri("https://nuxmv.fbk.eu/downloads/nuXmv-2.1.0-macos-universal.tar.xz"))
     outputFile.set(tmpTools.resolve("nuxmv-macos.tar.xz").toFile())
 }
 
